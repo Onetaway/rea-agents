@@ -1,0 +1,66 @@
+{
+  "name": "rea-agents",
+  "version": "7.0.0",
+  "description": "Reverse engineer anything from your terminal or agent with one CLI and MCP server.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.mjs",
+  "author": {
+    "name": "morluto",
+    "url": "https://github.com/morluto"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/morluto/rea.git"
+  },
+  "homepage": "https://rea.tools/",
+  "bugs": {
+    "url": "https://github.com/morluto/rea/issues"
+  },
+  "keywords": [
+    "reverse-engineering",
+    "binary-analysis",
+    "agents",
+    "agent-skills",
+    "cli",
+    "mcp-server",
+    "model-context-protocol",
+    "static-analysis",
+    "rea",
+    "decompiler",
+    "mcp",
+    "hopper",
+    "electron",
+    "javascript-analysis",
+    "ghidra",
+    "ida"
+  ],
+  "files": [
+    "index.mjs",
+    "mcp.json",
+    "SETUP.md",
+    "README.md",
+    "LICENSE",
+    "DISCLAIMER.md",
+    "assets",
+    "skills"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ]
+      }
+    ],
+    "provides": [
+      "skill",
+      "mcp"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
