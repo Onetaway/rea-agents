@@ -56,7 +56,7 @@
       }
     ],
     "provides": [
-      "skill",
+      "skills",
       "mcp"
     ]
   },
